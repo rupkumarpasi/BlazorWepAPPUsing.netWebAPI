@@ -1,0 +1,65 @@
+is_global = true
+build_property.EnableAotAnalyzer = 
+build_property.EnableSingleFileAnalyzer = 
+build_property.EnableTrimAnalyzer = false
+build_property.IncludeAllContentForSelfExtract = 
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = false
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = browser
+build_property.RootNamespace = BlazorUiUsingWebAPI
+build_property.RootNamespace = BlazorUiUsingWebAPI
+build_property.ProjectDir = C:\Users\acer\OneDrive\Desktop\CrudAPP\ToDOListCRUDWebAPI\BlazorUiUsingWebAPI\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = false
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\acer\OneDrive\Desktop\CrudAPP\ToDOListCRUDWebAPI\BlazorUiUsingWebAPI
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/acer/OneDrive/Desktop/CrudAPP/ToDOListCRUDWebAPI/BlazorUiUsingWebAPI/App.razor]
+build_metadata.AdditionalFiles.TargetPath = QXBwLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/acer/OneDrive/Desktop/CrudAPP/ToDOListCRUDWebAPI/BlazorUiUsingWebAPI/Pages/Counter.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ291bnRlci5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/acer/OneDrive/Desktop/CrudAPP/ToDOListCRUDWebAPI/BlazorUiUsingWebAPI/Pages/CrudOperation/CreateTask.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ3J1ZE9wZXJhdGlvblxDcmVhdGVUYXNrLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/acer/OneDrive/Desktop/CrudAPP/ToDOListCRUDWebAPI/BlazorUiUsingWebAPI/Pages/CrudOperation/EditTask.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ3J1ZE9wZXJhdGlvblxFZGl0VGFzay5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/acer/OneDrive/Desktop/CrudAPP/ToDOListCRUDWebAPI/BlazorUiUsingWebAPI/Pages/CrudOperation/Index.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ3J1ZE9wZXJhdGlvblxJbmRleC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/acer/OneDrive/Desktop/CrudAPP/ToDOListCRUDWebAPI/BlazorUiUsingWebAPI/Pages/Home.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSG9tZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/acer/OneDrive/Desktop/CrudAPP/ToDOListCRUDWebAPI/BlazorUiUsingWebAPI/Pages/Weather.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcV2VhdGhlci5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/acer/OneDrive/Desktop/CrudAPP/ToDOListCRUDWebAPI/BlazorUiUsingWebAPI/_Imports.razor]
+build_metadata.AdditionalFiles.TargetPath = X0ltcG9ydHMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/acer/OneDrive/Desktop/CrudAPP/ToDOListCRUDWebAPI/BlazorUiUsingWebAPI/Layout/MainLayout.razor]
+build_metadata.AdditionalFiles.TargetPath = TGF5b3V0XE1haW5MYXlvdXQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = b-hb1fbeowy7
+
+[C:/Users/acer/OneDrive/Desktop/CrudAPP/ToDOListCRUDWebAPI/BlazorUiUsingWebAPI/Layout/NavMenu.razor]
+build_metadata.AdditionalFiles.TargetPath = TGF5b3V0XE5hdk1lbnUucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = b-sgfeop3eby

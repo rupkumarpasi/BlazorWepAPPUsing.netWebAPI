@@ -1,0 +1,6 @@
+@ToDOListCRUDWebAPI_HostAddress = http://localhost:5175
+
+GET {{ToDOListCRUDWebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

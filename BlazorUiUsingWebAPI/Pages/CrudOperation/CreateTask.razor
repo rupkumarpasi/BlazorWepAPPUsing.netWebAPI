@@ -1,0 +1,42 @@
+﻿@page "/new-task"
+@inject HttpClient Http
+@using BlazorUiUsingWebAPI.Models
+@inject NavigationManager Navigation
+
+<h3>Create Task</h3>
+
+<div class="mb-3">
+    <label for="title" class="form-label">Title</label>
+    <input id="title" class="form-control" @bind="task.Title" />
+</div>
+<div class="mb-3">
+    <label for="description" class="form-label">Description</label>
+    <textarea id="description" class="form-control" @bind="task.Description"></textarea>
+</div>
+<div class="mb-3">
+    <label for="dueDate" class="form-label">Due Date</label>
+    <input id="dueDate" type="date" class="form-control" @bind="task.DueDate" />
+</div>
+<div class="form-check mb-3">
+    <input id="isCompleted" type="checkbox" class="form-check-input" @bind="task.IsCompleted" />
+    <label for="isCompleted" class="form-check-label">Completed</label>
+</div>
+
+<button class="btn btn-primary" @onclick="CreateNewTask">Create</button>
+<button class="btn btn-secondary ms-2" @onclick="Cancel">Cancel</button>
+
+@code {
+    private TodoTask task = new TodoTask { DueDate = DateTime.Today };
+
+    private async Task CreateNewTask()
+    {
+        await Http.PostAsJsonAsync("https://localhost:7063/api/Task", task);
+        Navigation.NavigateTo("/todolist");
+    }
+
+    private void Cancel()
+    {
+        Navigation.NavigateTo("/todolist");
+    }
+
+}

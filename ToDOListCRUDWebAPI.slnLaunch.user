@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "ToDOListCRUDWebAPI\\ToDOListCRUDWebAPI.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "BlazorUiUsingWebAPI\\BlazorUiUsingWebAPI.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

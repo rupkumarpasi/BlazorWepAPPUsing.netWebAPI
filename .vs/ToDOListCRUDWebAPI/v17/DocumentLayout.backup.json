@@ -1,0 +1,234 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\acer\\OneDrive\\Desktop\\CrudAPP\\ToDOListCRUDWebAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C7BFBB76-CEDC-4096-BEB1-77B73FB22BAC}|BlazorUiUsingWebAPI\\BlazorUiUsingWebAPI.csproj|c:\\users\\acer\\onedrive\\desktop\\crudapp\\todolistcrudwebapi\\blazoruiusingwebapi\\pages\\crudoperation\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C7BFBB76-CEDC-4096-BEB1-77B73FB22BAC}|BlazorUiUsingWebAPI\\BlazorUiUsingWebAPI.csproj|solutionrelative:blazoruiusingwebapi\\pages\\crudoperation\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7BFBB76-CEDC-4096-BEB1-77B73FB22BAC}|BlazorUiUsingWebAPI\\BlazorUiUsingWebAPI.csproj|c:\\users\\acer\\onedrive\\desktop\\crudapp\\todolistcrudwebapi\\blazoruiusingwebapi\\pages\\crudoperation\\edittask.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C7BFBB76-CEDC-4096-BEB1-77B73FB22BAC}|BlazorUiUsingWebAPI\\BlazorUiUsingWebAPI.csproj|solutionrelative:blazoruiusingwebapi\\pages\\crudoperation\\edittask.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7BFBB76-CEDC-4096-BEB1-77B73FB22BAC}|BlazorUiUsingWebAPI\\BlazorUiUsingWebAPI.csproj|c:\\users\\acer\\onedrive\\desktop\\crudapp\\todolistcrudwebapi\\blazoruiusingwebapi\\pages\\crudoperation\\createtask.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C7BFBB76-CEDC-4096-BEB1-77B73FB22BAC}|BlazorUiUsingWebAPI\\BlazorUiUsingWebAPI.csproj|solutionrelative:blazoruiusingwebapi\\pages\\crudoperation\\createtask.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7BFBB76-CEDC-4096-BEB1-77B73FB22BAC}|BlazorUiUsingWebAPI\\BlazorUiUsingWebAPI.csproj|c:\\users\\acer\\onedrive\\desktop\\crudapp\\todolistcrudwebapi\\blazoruiusingwebapi\\models\\todotask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7BFBB76-CEDC-4096-BEB1-77B73FB22BAC}|BlazorUiUsingWebAPI\\BlazorUiUsingWebAPI.csproj|solutionrelative:blazoruiusingwebapi\\models\\todotask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7BFBB76-CEDC-4096-BEB1-77B73FB22BAC}|BlazorUiUsingWebAPI\\BlazorUiUsingWebAPI.csproj|c:\\users\\acer\\onedrive\\desktop\\crudapp\\todolistcrudwebapi\\blazoruiusingwebapi\\blazoruiusingwebapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C7BFBB76-CEDC-4096-BEB1-77B73FB22BAC}|BlazorUiUsingWebAPI\\BlazorUiUsingWebAPI.csproj|solutionrelative:blazoruiusingwebapi\\blazoruiusingwebapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F6464A4-3AF9-461E-86CB-32B758C8381E}|ToDOListCRUDWebAPI\\ToDOListCRUDWebAPI.csproj|c:\\users\\acer\\onedrive\\desktop\\crudapp\\todolistcrudwebapi\\todolistcrudwebapi\\models\\todotask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F6464A4-3AF9-461E-86CB-32B758C8381E}|ToDOListCRUDWebAPI\\ToDOListCRUDWebAPI.csproj|solutionrelative:todolistcrudwebapi\\models\\todotask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F6464A4-3AF9-461E-86CB-32B758C8381E}|ToDOListCRUDWebAPI\\ToDOListCRUDWebAPI.csproj|c:\\users\\acer\\onedrive\\desktop\\crudapp\\todolistcrudwebapi\\todolistcrudwebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F6464A4-3AF9-461E-86CB-32B758C8381E}|ToDOListCRUDWebAPI\\ToDOListCRUDWebAPI.csproj|solutionrelative:todolistcrudwebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7BFBB76-CEDC-4096-BEB1-77B73FB22BAC}|BlazorUiUsingWebAPI\\BlazorUiUsingWebAPI.csproj|c:\\users\\acer\\onedrive\\desktop\\crudapp\\todolistcrudwebapi\\blazoruiusingwebapi\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C7BFBB76-CEDC-4096-BEB1-77B73FB22BAC}|BlazorUiUsingWebAPI\\BlazorUiUsingWebAPI.csproj|solutionrelative:blazoruiusingwebapi\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F6464A4-3AF9-461E-86CB-32B758C8381E}|ToDOListCRUDWebAPI\\ToDOListCRUDWebAPI.csproj|c:\\users\\acer\\onedrive\\desktop\\crudapp\\todolistcrudwebapi\\todolistcrudwebapi\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F6464A4-3AF9-461E-86CB-32B758C8381E}|ToDOListCRUDWebAPI\\ToDOListCRUDWebAPI.csproj|solutionrelative:todolistcrudwebapi\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F6464A4-3AF9-461E-86CB-32B758C8381E}|ToDOListCRUDWebAPI\\ToDOListCRUDWebAPI.csproj|c:\\users\\acer\\onedrive\\desktop\\crudapp\\todolistcrudwebapi\\todolistcrudwebapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4F6464A4-3AF9-461E-86CB-32B758C8381E}|ToDOListCRUDWebAPI\\ToDOListCRUDWebAPI.csproj|solutionrelative:todolistcrudwebapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F6464A4-3AF9-461E-86CB-32B758C8381E}|ToDOListCRUDWebAPI\\ToDOListCRUDWebAPI.csproj|c:\\users\\acer\\onedrive\\desktop\\crudapp\\todolistcrudwebapi\\todolistcrudwebapi\\controllers\\taskcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F6464A4-3AF9-461E-86CB-32B758C8381E}|ToDOListCRUDWebAPI\\ToDOListCRUDWebAPI.csproj|solutionrelative:todolistcrudwebapi\\controllers\\taskcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F6464A4-3AF9-461E-86CB-32B758C8381E}|ToDOListCRUDWebAPI\\ToDOListCRUDWebAPI.csproj|c:\\users\\acer\\onedrive\\desktop\\crudapp\\todolistcrudwebapi\\todolistcrudwebapi\\todolistcrudwebapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4F6464A4-3AF9-461E-86CB-32B758C8381E}|ToDOListCRUDWebAPI\\ToDOListCRUDWebAPI.csproj|solutionrelative:todolistcrudwebapi\\todolistcrudwebapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F6464A4-3AF9-461E-86CB-32B758C8381E}|ToDOListCRUDWebAPI\\ToDOListCRUDWebAPI.csproj|c:\\users\\acer\\onedrive\\desktop\\crudapp\\todolistcrudwebapi\\todolistcrudwebapi\\migrations\\20250920141804_initialsetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F6464A4-3AF9-461E-86CB-32B758C8381E}|ToDOListCRUDWebAPI\\ToDOListCRUDWebAPI.csproj|solutionrelative:todolistcrudwebapi\\migrations\\20250920141804_initialsetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CreateTask.razor",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Desktop\\CrudAPP\\ToDOListCRUDWebAPI\\BlazorUiUsingWebAPI\\Pages\\CrudOperation\\CreateTask.razor",
+              "RelativeDocumentMoniker": "BlazorUiUsingWebAPI\\Pages\\CrudOperation\\CreateTask.razor",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Desktop\\CrudAPP\\ToDOListCRUDWebAPI\\BlazorUiUsingWebAPI\\Pages\\CrudOperation\\CreateTask.razor",
+              "RelativeToolTip": "BlazorUiUsingWebAPI\\Pages\\CrudOperation\\CreateTask.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-20T16:21:24.544Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EditTask.razor",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Desktop\\CrudAPP\\ToDOListCRUDWebAPI\\BlazorUiUsingWebAPI\\Pages\\CrudOperation\\EditTask.razor",
+              "RelativeDocumentMoniker": "BlazorUiUsingWebAPI\\Pages\\CrudOperation\\EditTask.razor",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Desktop\\CrudAPP\\ToDOListCRUDWebAPI\\BlazorUiUsingWebAPI\\Pages\\CrudOperation\\EditTask.razor",
+              "RelativeToolTip": "BlazorUiUsingWebAPI\\Pages\\CrudOperation\\EditTask.razor",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAC4AAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-20T16:16:00.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TodoTask.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Desktop\\CrudAPP\\ToDOListCRUDWebAPI\\BlazorUiUsingWebAPI\\Models\\TodoTask.cs",
+              "RelativeDocumentMoniker": "BlazorUiUsingWebAPI\\Models\\TodoTask.cs",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Desktop\\CrudAPP\\ToDOListCRUDWebAPI\\BlazorUiUsingWebAPI\\Models\\TodoTask.cs",
+              "RelativeToolTip": "BlazorUiUsingWebAPI\\Models\\TodoTask.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T16:13:16.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BlazorUiUsingWebAPI.csproj",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Desktop\\CrudAPP\\ToDOListCRUDWebAPI\\BlazorUiUsingWebAPI\\BlazorUiUsingWebAPI.csproj",
+              "RelativeDocumentMoniker": "BlazorUiUsingWebAPI\\BlazorUiUsingWebAPI.csproj",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Desktop\\CrudAPP\\ToDOListCRUDWebAPI\\BlazorUiUsingWebAPI\\BlazorUiUsingWebAPI.csproj",
+              "RelativeToolTip": "BlazorUiUsingWebAPI\\BlazorUiUsingWebAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-20T16:12:27.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.razor",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Desktop\\CrudAPP\\ToDOListCRUDWebAPI\\BlazorUiUsingWebAPI\\Pages\\CrudOperation\\Index.razor",
+              "RelativeDocumentMoniker": "BlazorUiUsingWebAPI\\Pages\\CrudOperation\\Index.razor",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Desktop\\CrudAPP\\ToDOListCRUDWebAPI\\BlazorUiUsingWebAPI\\Pages\\CrudOperation\\Index.razor",
+              "RelativeToolTip": "BlazorUiUsingWebAPI\\Pages\\CrudOperation\\Index.razor",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAAAIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-20T15:49:16.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TaskController.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Desktop\\CrudAPP\\ToDOListCRUDWebAPI\\ToDOListCRUDWebAPI\\Controllers\\TaskController.cs",
+              "RelativeDocumentMoniker": "ToDOListCRUDWebAPI\\Controllers\\TaskController.cs",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Desktop\\CrudAPP\\ToDOListCRUDWebAPI\\ToDOListCRUDWebAPI\\Controllers\\TaskController.cs",
+              "RelativeToolTip": "ToDOListCRUDWebAPI\\Controllers\\TaskController.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAowFwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T15:37:07.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20250920141804_Initialsetup.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Desktop\\CrudAPP\\ToDOListCRUDWebAPI\\ToDOListCRUDWebAPI\\Migrations\\20250920141804_Initialsetup.cs",
+              "RelativeDocumentMoniker": "ToDOListCRUDWebAPI\\Migrations\\20250920141804_Initialsetup.cs",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Desktop\\CrudAPP\\ToDOListCRUDWebAPI\\ToDOListCRUDWebAPI\\Migrations\\20250920141804_Initialsetup.cs",
+              "RelativeToolTip": "ToDOListCRUDWebAPI\\Migrations\\20250920141804_Initialsetup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T14:18:04.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Desktop\\CrudAPP\\ToDOListCRUDWebAPI\\ToDOListCRUDWebAPI\\Models\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "ToDOListCRUDWebAPI\\Models\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Desktop\\CrudAPP\\ToDOListCRUDWebAPI\\ToDOListCRUDWebAPI\\Models\\AppDbContext.cs",
+              "RelativeToolTip": "ToDOListCRUDWebAPI\\Models\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T14:16:17.797Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TodoTask.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Desktop\\CrudAPP\\ToDOListCRUDWebAPI\\ToDOListCRUDWebAPI\\Models\\TodoTask.cs",
+              "RelativeDocumentMoniker": "ToDOListCRUDWebAPI\\Models\\TodoTask.cs",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Desktop\\CrudAPP\\ToDOListCRUDWebAPI\\ToDOListCRUDWebAPI\\Models\\TodoTask.cs",
+              "RelativeToolTip": "ToDOListCRUDWebAPI\\Models\\TodoTask.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAUwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T13:41:33.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Desktop\\CrudAPP\\ToDOListCRUDWebAPI\\ToDOListCRUDWebAPI\\Program.cs",
+              "RelativeDocumentMoniker": "ToDOListCRUDWebAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Desktop\\CrudAPP\\ToDOListCRUDWebAPI\\ToDOListCRUDWebAPI\\Program.cs",
+              "RelativeToolTip": "ToDOListCRUDWebAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T13:47:14.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Desktop\\CrudAPP\\ToDOListCRUDWebAPI\\BlazorUiUsingWebAPI\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "BlazorUiUsingWebAPI\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Desktop\\CrudAPP\\ToDOListCRUDWebAPI\\BlazorUiUsingWebAPI\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "BlazorUiUsingWebAPI\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABUAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-20T15:57:49.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Desktop\\CrudAPP\\ToDOListCRUDWebAPI\\ToDOListCRUDWebAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "ToDOListCRUDWebAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Desktop\\CrudAPP\\ToDOListCRUDWebAPI\\ToDOListCRUDWebAPI\\appsettings.json",
+              "RelativeToolTip": "ToDOListCRUDWebAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-20T13:49:11.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ToDOListCRUDWebAPI.csproj",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Desktop\\CrudAPP\\ToDOListCRUDWebAPI\\ToDOListCRUDWebAPI\\ToDOListCRUDWebAPI.csproj",
+              "RelativeDocumentMoniker": "ToDOListCRUDWebAPI\\ToDOListCRUDWebAPI.csproj",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Desktop\\CrudAPP\\ToDOListCRUDWebAPI\\ToDOListCRUDWebAPI\\ToDOListCRUDWebAPI.csproj",
+              "RelativeToolTip": "ToDOListCRUDWebAPI\\ToDOListCRUDWebAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-20T13:40:26.377Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
